@@ -8,8 +8,8 @@ Claude Code (and Codex / Cursor) skills for **[Pixil](https://www.pixil.space)**
 
 | Skill | Invoke | What it does |
 |---|---|---|
-| **generate** | `/pixil:generate` | Text-to-image, image edit (1-6 refs), text-to-video, image-to-video with motion presets, lip sync. |
-| **ads** | `/pixil:ads` | Branded ad creatives from a saved brand profile (colors, voice, audience, logo). |
+| **pixil-generate** | `/pixil:pixil-generate` | Text-to-image, image edit (1-6 refs), text-to-video, image-to-video with motion presets, lip sync. |
+| **pixil-ads** | `/pixil:pixil-ads` | Branded ad creatives from a saved brand profile (colors, voice, audience, logo). |
 
 ## Install
 

@@ -18,7 +18,7 @@ The skills need **Node 18+** and a **Pixil token**.
 /plugin marketplace add P1tak4s/pixil-skill
 /plugin install pixil@pixil
 ```
-Then invoke with `/pixil:generate` or `/pixil:ads`, or just describe what you want.
+Then invoke with `/pixil:pixil-generate` or `/pixil:pixil-ads`, or just describe what you want.
 
 ### Option B — `skills` CLI
 ```bash
